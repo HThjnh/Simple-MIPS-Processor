@@ -1,39 +1,5 @@
 <?xml version="1.0" ?>
 <LOG_ROOT>
 	<PROJECT NAME="23521501_23520097">
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_17" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_26" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_8" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_1" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_10" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_18" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_27" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_9" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|mux2_32bit:inst9|BUSMUX:inst|lpm_mux:$00000" CBX_FILE_NAME="mux_9oc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_11" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_19" CBX_FILE_NAME="mux_d3d.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_2" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_20" CBX_FILE_NAME="mux_d3d.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_28" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_12" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_21" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_29" CBX_FILE_NAME="mux_d3d.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_3" CBX_FILE_NAME="mux_d3d.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst|lpm_mux:$00000" CBX_FILE_NAME="mux_9oc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_13" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_22" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_4" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_14" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_23" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_5" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_15" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_24" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_6" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|mux2_32bit:inst6|BUSMUX:inst|lpm_mux:$00000" CBX_FILE_NAME="mux_9oc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_16" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_25" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_7" CBX_FILE_NAME="mux_3nc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|mux2_5bit:inst7|BUSMUX:inst|lpm_mux:$00000" CBX_FILE_NAME="mux_pmc.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|FINAL|Datapath:inst|IMEM32bit:inst1|lpm_mux:rom_rtl_0" CBX_FILE_NAME="mux_3nc.tdf"/>
 	</PROJECT>
 </LOG_ROOT>

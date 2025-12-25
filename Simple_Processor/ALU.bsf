@@ -26,8 +26,8 @@ applicable agreement for further details.
 	(port
 		(pt 0 32)
 		(input)
-		(text "ALUControl[1..0]" (rect 0 0 105 15)(font "Arial" (font_size 8)))
-		(text "ALUControl[1..0]" (rect 21 27 126 42)(font "Arial" (font_size 8)))
+		(text "ALUControl[3..0]" (rect 0 0 105 15)(font "Arial" (font_size 8)))
+		(text "ALUControl[3..0]" (rect 21 27 126 42)(font "Arial" (font_size 8)))
 		(line (pt 0 32)(pt 16 32)(line_width 3))
 	)
 	(port

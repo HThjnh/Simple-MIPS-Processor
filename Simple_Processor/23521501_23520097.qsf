@@ -38,7 +38,7 @@
 
 set_global_assignment -name FAMILY "Cyclone II"
 set_global_assignment -name DEVICE EP2C35F672C6
-set_global_assignment -name TOP_LEVEL_ENTITY FINAL
+set_global_assignment -name TOP_LEVEL_ENTITY Reg_8bit
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "22:55:56  DECEMBER 13, 2025"
 set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
@@ -91,9 +91,32 @@ set_global_assignment -name BDF_FILE 4.bdf
 set_global_assignment -name BDF_FILE Datapath.bdf
 set_global_assignment -name VECTOR_WAVEFORM_FILE IMEM_32bit.vwf
 set_global_assignment -name BDF_FILE FINAL.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE FINAL.vwf
+set_global_assignment -name BDF_FILE mux21_4bit.bdf
+set_global_assignment -name BDF_FILE CMP_1bit.bdf
+set_global_assignment -name BDF_FILE CMP_5bit.bdf
+set_global_assignment -name QIP_FILE lpm_constant0.qip
+set_global_assignment -name QIP_FILE lpm_constant1.qip
+set_global_assignment -name BDF_FILE ALUControl.bdf
+set_global_assignment -name QIP_FILE lpm_constant2.qip
+set_global_assignment -name QIP_FILE lpm_constant3.qip
+set_global_assignment -name QIP_FILE lpm_constant4.qip
+set_global_assignment -name QIP_FILE lpm_constant5.qip
+set_global_assignment -name BDF_FILE Control.bdf
+set_global_assignment -name BDF_FILE 4_1Encoder.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE 4_1Encoder.vwf
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name EDA_GENERATE_FUNCTIONAL_NETLIST ON -section_id eda_simulation
+set_global_assignment -name VERILOG_FILE DataMem.v
+set_global_assignment -name VECTOR_WAVEFORM_FILE Datapath.vwf
+set_global_assignment -name BDF_FILE Sign_Extend.bdf
+set_global_assignment -name VECTOR_WAVEFORM_FILE Waveform.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE ALUControl.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE ALUControl1.vwf
+set_global_assignment -name VECTOR_WAVEFORM_FILE CU1.vwf
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
-set_global_assignment -name VECTOR_WAVEFORM_FILE FINAL.vwf
-set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "C:/HocTap/2025-2026/LLS/PROJECT/LAB6/FINAL.vwf"
+set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "C:/HocTap/2025-2026/LLS/PROJECT/MIPS_Processor/Simple_Processor/Reg_8bit.vwf"

@@ -21,9 +21,25 @@ applicable agreement for further details.
 (header "graphic" (version "1.4"))
 (pin
 	(input)
+	(rect 80 352 248 368)
+	(text "INPUT" (rect 125 0 158 12)(font "Arial" (font_size 6)))
+	(text "Sel" (rect 5 0 22 14)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 151 19)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
 	(rect 80 280 248 296)
 	(text "INPUT" (rect 125 0 158 12)(font "Arial" (font_size 6)))
-	(text "I0[4..0]" (rect 5 0 42 14)(font "Arial" ))
+	(text "rt[4..0]" (rect 5 0 42 14)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -39,23 +55,7 @@ applicable agreement for further details.
 	(input)
 	(rect 80 312 248 328)
 	(text "INPUT" (rect 125 0 158 12)(font "Arial" (font_size 6)))
-	(text "I1[4..0]" (rect 5 0 42 14)(font "Arial" ))
-	(pt 168 8)
-	(drawing
-		(line (pt 84 12)(pt 109 12))
-		(line (pt 84 4)(pt 109 4))
-		(line (pt 113 8)(pt 168 8))
-		(line (pt 84 12)(pt 84 4))
-		(line (pt 109 4)(pt 113 8))
-		(line (pt 109 12)(pt 113 8))
-	)
-	(text "VCC" (rect 128 7 151 19)(font "Arial" (font_size 6)))
-)
-(pin
-	(input)
-	(rect 80 352 248 368)
-	(text "INPUT" (rect 125 0 158 12)(font "Arial" (font_size 6)))
-	(text "Sel" (rect 5 0 23 14)(font "Arial" ))
+	(text "rd[4..0]" (rect 5 0 46 14)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -69,9 +69,9 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 440 296 616 312)
+	(rect 400 296 576 312)
 	(text "OUTPUT" (rect 1 0 44 12)(font "Arial" (font_size 6)))
-	(text "Y[4..0]" (rect 90 0 127 14)(font "Arial" ))
+	(text "WD[4..0]" (rect 90 0 138 14)(font "Arial" ))
 	(pt 0 8)
 	(drawing
 		(line (pt 0 8)(pt 52 8))
@@ -132,11 +132,6 @@ applicable agreement for further details.
 	(annotation_block (parameter)(rect 376 224 508 254))
 )
 (connector
-	(pt 376 304)
-	(pt 440 304)
-	(bus)
-)
-(connector
 	(pt 320 344)
 	(pt 320 360)
 )
@@ -152,5 +147,10 @@ applicable agreement for further details.
 (connector
 	(pt 264 320)
 	(pt 248 320)
+	(bus)
+)
+(connector
+	(pt 376 304)
+	(pt 400 304)
 	(bus)
 )

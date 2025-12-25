@@ -1,5 +1,5 @@
 Analysis & Synthesis report for 23521501_23520097
-Tue Dec 16 22:03:55 2025
+Tue Dec 23 23:56:09 2025
 Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
 
 
@@ -13,14 +13,9 @@ Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edit
   5. Analysis & Synthesis Source Files Read
   6. Analysis & Synthesis Resource Usage Summary
   7. Analysis & Synthesis Resource Utilization by Entity
-  8. Registers Removed During Synthesis
-  9. General Register Statistics
- 10. Parameter Settings for User Entity Instance: Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst
- 11. Parameter Settings for User Entity Instance: Datapath:inst|mux2_32bit:inst9|BUSMUX:inst
- 12. Parameter Settings for User Entity Instance: Datapath:inst|mux2_5bit:inst7|BUSMUX:inst
- 13. Parameter Settings for User Entity Instance: Datapath:inst|mux2_32bit:inst6|BUSMUX:inst
- 14. Elapsed Time Per Partition
- 15. Analysis & Synthesis Messages
+  8. General Register Statistics
+  9. Elapsed Time Per Partition
+ 10. Analysis & Synthesis Messages
 
 
 
@@ -46,16 +41,16 @@ applicable agreement for further details.
 +--------------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                         ;
 +------------------------------------+-------------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Tue Dec 16 22:03:55 2025           ;
+; Analysis & Synthesis Status        ; Successful - Tue Dec 23 23:56:09 2025           ;
 ; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
 ; Revision Name                      ; 23521501_23520097                               ;
-; Top-level Entity Name              ; FINAL                                           ;
+; Top-level Entity Name              ; Reg_8bit                                        ;
 ; Family                             ; Cyclone II                                      ;
-; Total logic elements               ; 226                                             ;
-;     Total combinational functions  ; 194                                             ;
-;     Dedicated logic registers      ; 94                                              ;
-; Total registers                    ; 94                                              ;
-; Total pins                         ; 275                                             ;
+; Total logic elements               ; 8                                               ;
+;     Total combinational functions  ; 0                                               ;
+;     Dedicated logic registers      ; 8                                               ;
+; Total registers                    ; 8                                               ;
+; Total pins                         ; 19                                              ;
 ; Total virtual pins                 ; 0                                               ;
 ; Total memory bits                  ; 0                                               ;
 ; Embedded Multiplier 9-bit elements ; 0                                               ;
@@ -69,7 +64,7 @@ applicable agreement for further details.
 ; Option                                                                     ; Setting            ; Default Value      ;
 +----------------------------------------------------------------------------+--------------------+--------------------+
 ; Device                                                                     ; EP2C35F672C6       ;                    ;
-; Top-level entity name                                                      ; FINAL              ; 23521501_23520097  ;
+; Top-level entity name                                                      ; Reg_8bit           ; 23521501_23520097  ;
 ; Family name                                                                ; Cyclone II         ; Cyclone IV GX      ;
 ; Use smart compilation                                                      ; Off                ; Off                ;
 ; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation ; On                 ; On                 ;
@@ -159,850 +154,54 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +----------------------------+--------+
 
 
-+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                                     ;
-+----------------------------------+-----------------+------------------------------------------+------------------------------------------------------------------+---------+
-; File Name with User-Entered Path ; Used in Netlist ; File Type                                ; File Name with Absolute Path                                     ; Library ;
-+----------------------------------+-----------------+------------------------------------------+------------------------------------------------------------------+---------+
-; CU.bdf                           ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/CU.bdf                      ;         ;
-; mux2_1bit.bdf                    ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/mux2_1bit.bdf               ;         ;
-; SignExtend.bdf                   ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/SignExtend.bdf              ;         ;
-; Reg_8bit.bdf                     ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/Reg_8bit.bdf                ;         ;
-; Reg_32bit.bdf                    ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/Reg_32bit.bdf               ;         ;
-; 3to8Decoder.bdf                  ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/3to8Decoder.bdf             ;         ;
-; 2to4Decoder.bdf                  ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/2to4Decoder.bdf             ;         ;
-; 5to32Decoder.bdf                 ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/5to32Decoder.bdf            ;         ;
-; mux2_5bit.bdf                    ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/mux2_5bit.bdf               ;         ;
-; mux2_32bit.bdf                   ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/mux2_32bit.bdf              ;         ;
-; mux5to1.bdf                      ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/mux5to1.bdf                 ;         ;
-; mux5to1_32bit.bdf                ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/mux5to1_32bit.bdf           ;         ;
-; RegFile_32bit.bdf                ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/RegFile_32bit.bdf           ;         ;
-; MC_32bit.bdf                     ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/MC_32bit.bdf                ;         ;
-; DataMem.bdf                      ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/DataMem.bdf                 ;         ;
-; FA_1bit.bdf                      ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/FA_1bit.bdf                 ;         ;
-; FA_32bit.bdf                     ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/FA_32bit.bdf                ;         ;
-; ALU.bdf                          ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/ALU.bdf                     ;         ;
-; IMEM32bit.v                      ; yes             ; User Verilog HDL File                    ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/IMEM32bit.v                 ;         ;
-; 4.bdf                            ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/4.bdf                       ;         ;
-; Datapath.bdf                     ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/Datapath.bdf                ;         ;
-; FINAL.bdf                        ; yes             ; User Block Diagram/Schematic File        ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/FINAL.bdf                   ;         ;
-; binary2.txt                      ; yes             ; Auto-Found File                          ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/binary2.txt                 ;         ;
-; busmux.tdf                       ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/busmux.tdf     ;         ;
-; lpm_mux.inc                      ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/lpm_mux.inc    ;         ;
-; lpm_mux.tdf                      ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/lpm_mux.tdf    ;         ;
-; aglobal130.inc                   ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/aglobal130.inc ;         ;
-; muxlut.inc                       ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/muxlut.inc     ;         ;
-; bypassff.inc                     ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/bypassff.inc   ;         ;
-; altshift.inc                     ; yes             ; Megafunction                             ; c:/altera/13.0sp1/quartus/libraries/megafunctions/altshift.inc   ;         ;
-; db/mux_9oc.tdf                   ; yes             ; Auto-Generated Megafunction              ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/db/mux_9oc.tdf              ;         ;
-; fa.bdf                           ; yes             ; Auto-Found Block Diagram/Schematic File  ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/fa.bdf                      ;         ;
-; db/mux_pmc.tdf                   ; yes             ; Auto-Generated Megafunction              ; C:/HocTap/2025-2026/LLS/PROJECT/LAB6/db/mux_pmc.tdf              ;         ;
-+----------------------------------+-----------------+------------------------------------------+------------------------------------------------------------------+---------+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                            ;
++----------------------------------+-----------------+------------------------------------+-------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                          ; File Name with Absolute Path                                                  ; Library ;
++----------------------------------+-----------------+------------------------------------+-------------------------------------------------------------------------------+---------+
+; mux2_1bit.bdf                    ; yes             ; User Block Diagram/Schematic File  ; C:/HocTap/2025-2026/LLS/PROJECT/MIPS_Processor/Simple_Processor/mux2_1bit.bdf ;         ;
+; Reg_8bit.bdf                     ; yes             ; User Block Diagram/Schematic File  ; C:/HocTap/2025-2026/LLS/PROJECT/MIPS_Processor/Simple_Processor/Reg_8bit.bdf  ;         ;
++----------------------------------+-----------------+------------------------------------+-------------------------------------------------------------------------------+---------+
 
 
-+-----------------------------------------------------------------------------------+
-; Analysis & Synthesis Resource Usage Summary                                       ;
-+---------------------------------------------+-------------------------------------+
-; Resource                                    ; Usage                               ;
-+---------------------------------------------+-------------------------------------+
-; Estimated Total logic elements              ; 226                                 ;
-;                                             ;                                     ;
-; Total combinational functions               ; 194                                 ;
-; Logic element usage by number of LUT inputs ;                                     ;
-;     -- 4 input functions                    ; 125                                 ;
-;     -- 3 input functions                    ; 56                                  ;
-;     -- <=2 input functions                  ; 13                                  ;
-;                                             ;                                     ;
-; Logic elements by mode                      ;                                     ;
-;     -- normal mode                          ; 194                                 ;
-;     -- arithmetic mode                      ; 0                                   ;
-;                                             ;                                     ;
-; Total registers                             ; 94                                  ;
-;     -- Dedicated logic registers            ; 94                                  ;
-;     -- I/O registers                        ; 0                                   ;
-;                                             ;                                     ;
-; I/O pins                                    ; 275                                 ;
-; Embedded Multiplier 9-bit elements          ; 0                                   ;
-; Maximum fan-out node                        ; Datapath:inst|IMEM32bit:inst1|rom~0 ;
-; Maximum fan-out                             ; 124                                 ;
-; Total fan-out                               ; 1277                                ;
-; Average fan-out                             ; 2.27                                ;
-+---------------------------------------------+-------------------------------------+
++-----------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary         ;
++---------------------------------------------+-------+
+; Resource                                    ; Usage ;
++---------------------------------------------+-------+
+; Estimated Total logic elements              ; 8     ;
+;                                             ;       ;
+; Total combinational functions               ; 0     ;
+; Logic element usage by number of LUT inputs ;       ;
+;     -- 4 input functions                    ; 0     ;
+;     -- 3 input functions                    ; 0     ;
+;     -- <=2 input functions                  ; 0     ;
+;                                             ;       ;
+; Logic elements by mode                      ;       ;
+;     -- normal mode                          ; 0     ;
+;     -- arithmetic mode                      ; 0     ;
+;                                             ;       ;
+; Total registers                             ; 8     ;
+;     -- Dedicated logic registers            ; 8     ;
+;     -- I/O registers                        ; 0     ;
+;                                             ;       ;
+; I/O pins                                    ; 19    ;
+; Embedded Multiplier 9-bit elements          ; 0     ;
+; Maximum fan-out node                        ; CLK   ;
+; Maximum fan-out                             ; 8     ;
+; Total fan-out                               ; 40    ;
+; Average fan-out                             ; 1.48  ;
++---------------------------------------------+-------+
 
 
-+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                      ;
-+--------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------------------------------------------------------------------------+--------------+
-; Compilation Hierarchy Node                 ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                              ; Library Name ;
-+--------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------------------------------------------------------------------------+--------------+
-; |FINAL                                     ; 194 (0)           ; 94 (0)       ; 0           ; 0            ; 0       ; 0         ; 275  ; 0            ; |FINAL                                                                                           ; work         ;
-;    |CU:inst2|                              ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|CU:inst2                                                                                  ; work         ;
-;    |Datapath:inst|                         ; 193 (0)           ; 94 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst                                                                             ; work         ;
-;       |ALU:inst|                           ; 43 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst                                                                    ; work         ;
-;          |FA_32bit:inst1|                  ; 11 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|FA_32bit:inst1                                                     ; work         ;
-;             |FA:inst33|                    ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|FA_32bit:inst1|FA:inst33                                           ; work         ;
-;             |FA:inst34|                    ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|FA_32bit:inst1|FA:inst34                                           ; work         ;
-;          |mux2_32bit:inst6|                ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|mux2_32bit:inst6                                                   ; work         ;
-;             |busmux:inst|                  ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|mux2_32bit:inst6|busmux:inst                                       ; work         ;
-;                |lpm_mux:$00000|            ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000                        ; work         ;
-;                   |mux_9oc:auto_generated| ; 32 (32)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|ALU:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated ; work         ;
-;       |DataMem:inst2|                      ; 3 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|DataMem:inst2                                                               ; work         ;
-;          |MC_32bit:inst1|                  ; 3 (3)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|DataMem:inst2|MC_32bit:inst1                                                ; work         ;
-;       |FA_32bit:inst13|                    ; 10 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13                                                             ; work         ;
-;          |FA:inst11|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst11                                                   ; work         ;
-;          |FA:inst14|                       ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst14                                                   ; work         ;
-;          |FA:inst17|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst17                                                   ; work         ;
-;          |FA:inst20|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst20                                                   ; work         ;
-;          |FA:inst23|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst23                                                   ; work         ;
-;          |FA:inst26|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst26                                                   ; work         ;
-;          |FA:inst29|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst29                                                   ; work         ;
-;          |FA:inst32|                       ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA:inst32                                                   ; work         ;
-;          |FA_1bit:inst5|                   ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|FA_32bit:inst13|FA_1bit:inst5                                               ; work         ;
-;       |IMEM32bit:inst1|                    ; 10 (10)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|IMEM32bit:inst1                                                             ; work         ;
-;       |RegFile_32bit:inst4|                ; 34 (0)            ; 64 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4                                                         ; work         ;
-;          |5to32Decoder:inst|               ; 1 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|5to32Decoder:inst                                       ; work         ;
-;             |3to8Decoder:inst|             ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|5to32Decoder:inst|3to8Decoder:inst                      ; work         ;
-;          |Reg_32bit:inst3|                 ; 0 (0)             ; 32 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst3                                         ; work         ;
-;             |Reg_8bit:inst1|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst3|Reg_8bit:inst1                          ; work         ;
-;             |Reg_8bit:inst2|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst3|Reg_8bit:inst2                          ; work         ;
-;             |Reg_8bit:inst3|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst3|Reg_8bit:inst3                          ; work         ;
-;             |Reg_8bit:inst|                ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst3|Reg_8bit:inst                           ; work         ;
-;          |Reg_32bit:inst6|                 ; 0 (0)             ; 32 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst6                                         ; work         ;
-;             |Reg_8bit:inst1|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst6|Reg_8bit:inst1                          ; work         ;
-;             |Reg_8bit:inst2|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst6|Reg_8bit:inst2                          ; work         ;
-;             |Reg_8bit:inst3|               ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst6|Reg_8bit:inst3                          ; work         ;
-;             |Reg_8bit:inst|                ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst6|Reg_8bit:inst                           ; work         ;
-;          |mux5to1_32bit:inst8|             ; 33 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8                                     ; work         ;
-;             |mux5to1:inst36|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst36                      ; work         ;
-;             |mux5to1:inst37|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst37                      ; work         ;
-;             |mux5to1:inst38|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst38                      ; work         ;
-;             |mux5to1:inst39|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst39                      ; work         ;
-;             |mux5to1:inst40|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst40                      ; work         ;
-;             |mux5to1:inst41|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst41                      ; work         ;
-;             |mux5to1:inst42|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst42                      ; work         ;
-;             |mux5to1:inst43|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst43                      ; work         ;
-;             |mux5to1:inst44|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst44                      ; work         ;
-;             |mux5to1:inst45|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst45                      ; work         ;
-;             |mux5to1:inst46|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst46                      ; work         ;
-;             |mux5to1:inst47|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst47                      ; work         ;
-;             |mux5to1:inst48|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst48                      ; work         ;
-;             |mux5to1:inst49|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst49                      ; work         ;
-;             |mux5to1:inst50|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst50                      ; work         ;
-;             |mux5to1:inst51|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst51                      ; work         ;
-;             |mux5to1:inst52|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst52                      ; work         ;
-;             |mux5to1:inst53|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst53                      ; work         ;
-;             |mux5to1:inst54|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst54                      ; work         ;
-;             |mux5to1:inst55|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst55                      ; work         ;
-;             |mux5to1:inst56|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst56                      ; work         ;
-;             |mux5to1:inst57|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst57                      ; work         ;
-;             |mux5to1:inst58|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst58                      ; work         ;
-;             |mux5to1:inst59|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst59                      ; work         ;
-;             |mux5to1:inst60|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst60                      ; work         ;
-;             |mux5to1:inst61|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst61                      ; work         ;
-;             |mux5to1:inst62|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst62                      ; work         ;
-;             |mux5to1:inst63|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst63                      ; work         ;
-;             |mux5to1:inst64|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst64                      ; work         ;
-;             |mux5to1:inst65|               ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst65                      ; work         ;
-;             |mux5to1:inst66|               ; 2 (2)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst66                      ; work         ;
-;             |mux5to1:inst|                 ; 1 (1)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst8|mux5to1:inst                        ; work         ;
-;       |Reg_32bit:inst12|                   ; 29 (0)            ; 30 (0)       ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|Reg_32bit:inst12                                                            ; work         ;
-;          |Reg_8bit:inst1|                  ; 8 (8)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst1                                             ; work         ;
-;          |Reg_8bit:inst2|                  ; 8 (8)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst2                                             ; work         ;
-;          |Reg_8bit:inst3|                  ; 8 (8)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst3                                             ; work         ;
-;          |Reg_8bit:inst|                   ; 5 (5)             ; 6 (6)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst                                              ; work         ;
-;       |mux2_32bit:inst6|                   ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst6                                                            ; work         ;
-;          |busmux:inst|                     ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst6|busmux:inst                                                ; work         ;
-;             |lpm_mux:$00000|               ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000                                 ; work         ;
-;                |mux_9oc:auto_generated|    ; 32 (32)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated          ; work         ;
-;       |mux2_32bit:inst9|                   ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst9                                                            ; work         ;
-;          |busmux:inst|                     ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst9|busmux:inst                                                ; work         ;
-;             |lpm_mux:$00000|               ; 32 (0)            ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000                                 ; work         ;
-;                |mux_9oc:auto_generated|    ; 32 (32)           ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |FINAL|Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated          ; work         ;
-+--------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+--------------------------------------------------------------------------------------------------+--------------+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                         ;
++----------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------+--------------+
+; Compilation Hierarchy Node ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name ; Library Name ;
++----------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------+--------------+
+; |Reg_8bit                  ; 0 (0)             ; 8 (8)        ; 0           ; 0            ; 0       ; 0         ; 19   ; 0            ; |Reg_8bit           ; work         ;
++----------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+---------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
-
-
-+-------------------------------------------------------------------------------------------------------------------------------------------+
-; Registers Removed During Synthesis                                                                                                        ;
-+-------------------------------------------------------------------------+-----------------------------------------------------------------+
-; Register name                                                           ; Reason for Removal                                              ;
-+-------------------------------------------------------------------------+-----------------------------------------------------------------+
-; Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst|inst20                     ; Merged with Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst|inst19 ;
-; Datapath:inst|Reg_32bit:inst12|Reg_8bit:inst|inst19                     ; Stuck at GND due to stuck port data_in                          ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst20  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst19  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst18  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst17  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst16  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst15  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst14  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst|inst13  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst3|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst1|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst5|Reg_8bit:inst2|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst                          ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst2                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst2                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst2                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst3                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst3                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst3                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst4                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst4                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst4                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst5                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst5                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst5                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst6                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst6                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst6                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst7                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst7                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst7                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst8                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst8                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst8                         ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst17                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst17                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst17                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst18                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst18                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst18                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst19                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst19                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst19                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst20                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst20                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst20                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst21                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst21                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst21                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst22                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst22                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst22                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst23                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst23                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst23                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst24                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst24                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst24                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst35                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst35                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst35                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst33                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst33                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst33                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst34                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst34                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst34                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst36                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst36                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst36                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst37                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst37                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst37                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst38                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst38                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst38                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst39                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst39                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst39                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst40                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst40                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst40                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst50                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst50                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst50                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst49                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst49                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst49                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst51                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst51                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst51                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst52                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst52                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst52                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst53                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst53                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst53                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst54                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst54                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst54                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst55                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst55                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst55                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst2|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst3|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst4|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst5|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst6|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst7|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst8|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst9|inst56                       ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst10|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst11|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst12|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst13|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst14|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst15|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst16|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst17|inst56                      ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|DataMem:inst2|MC_32bit:inst|inst56                        ; Stuck at GND due to stuck port clock                            ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst20  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst20  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst19  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst19  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst18  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst18  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst17  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst17  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst16  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst16  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst15  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst15  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst14  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst14  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst|inst13  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst|inst13  ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst3|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst3|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst1|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst1|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst20 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst19 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst18 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst17 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst16 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst15 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst14 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst2|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst4|Reg_8bit:inst2|inst13 ; Stuck at GND due to stuck port clock_enable                     ;
-; Total Number of Removed Registers = 674                                 ;                                                                 ;
-+-------------------------------------------------------------------------+-----------------------------------------------------------------+
 
 
 +------------------------------------------------------+
@@ -1010,54 +209,14 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 94    ;
+; Total registers                              ; 8     ;
 ; Number of registers using Synchronous Clear  ; 0     ;
 ; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 94    ;
+; Number of registers using Asynchronous Clear ; 8     ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 64    ;
+; Number of registers using Clock Enable       ; 8     ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
-
-
-+--------------------------------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst ;
-+----------------+-------+-------------------------------------------------------------------------+
-; Parameter Name ; Value ; Type                                                                    ;
-+----------------+-------+-------------------------------------------------------------------------+
-; WIDTH          ; 32    ; Untyped                                                                 ;
-+----------------+-------+-------------------------------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+-----------------------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Datapath:inst|mux2_32bit:inst9|BUSMUX:inst ;
-+----------------+-------+----------------------------------------------------------------+
-; Parameter Name ; Value ; Type                                                           ;
-+----------------+-------+----------------------------------------------------------------+
-; WIDTH          ; 32    ; Untyped                                                        ;
-+----------------+-------+----------------------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+----------------------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Datapath:inst|mux2_5bit:inst7|BUSMUX:inst ;
-+----------------+-------+---------------------------------------------------------------+
-; Parameter Name ; Value ; Type                                                          ;
-+----------------+-------+---------------------------------------------------------------+
-; WIDTH          ; 5     ; Untyped                                                       ;
-+----------------+-------+---------------------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
-
-
-+-----------------------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Datapath:inst|mux2_32bit:inst6|BUSMUX:inst ;
-+----------------+-------+----------------------------------------------------------------+
-; Parameter Name ; Value ; Type                                                           ;
-+----------------+-------+----------------------------------------------------------------+
-; WIDTH          ; 32    ; Untyped                                                        ;
-+----------------+-------+----------------------------------------------------------------+
-Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
 
 
 +-------------------------------+
@@ -1065,7 +224,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:01     ;
+; Top            ; 00:00:00     ;
 +----------------+--------------+
 
 
@@ -1075,7 +234,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Analysis & Synthesis
     Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
-    Info: Processing started: Tue Dec 16 22:03:49 2025
+    Info: Processing started: Tue Dec 23 23:56:07 2025
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off 23521501_23520097 -c 23521501_23520097
 Warning (20028): Parallel compilation is not licensed and has been disabled
 Info (12021): Found 1 design units, including 1 entities, in source file cu.bdf
@@ -1124,171 +283,52 @@ Info (12021): Found 1 design units, including 1 entities, in source file datapat
     Info (12023): Found entity 1: Datapath
 Info (12021): Found 1 design units, including 1 entities, in source file final.bdf
     Info (12023): Found entity 1: FINAL
-Info (12127): Elaborating entity "FINAL" for the top level hierarchy
-Info (12128): Elaborating entity "Datapath" for hierarchy "Datapath:inst"
-Info (12128): Elaborating entity "ALU" for hierarchy "Datapath:inst|ALU:inst"
-Info (12128): Elaborating entity "mux2_32bit" for hierarchy "Datapath:inst|ALU:inst|mux2_32bit:inst6"
-Info (12128): Elaborating entity "BUSMUX" for hierarchy "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst"
-Info (12130): Elaborated megafunction instantiation "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst"
-Info (12133): Instantiated megafunction "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst" with the following parameter:
-    Info (12134): Parameter "WIDTH" = "32"
-Info (12128): Elaborating entity "lpm_mux" for hierarchy "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst|lpm_mux:$00000"
-Info (12131): Elaborated megafunction instantiation "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst|lpm_mux:$00000", which is child of megafunction instantiation "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst"
-Info (12021): Found 1 design units, including 1 entities, in source file db/mux_9oc.tdf
-    Info (12023): Found entity 1: mux_9oc
-Info (12128): Elaborating entity "mux_9oc" for hierarchy "Datapath:inst|ALU:inst|mux2_32bit:inst6|BUSMUX:inst|lpm_mux:$00000|mux_9oc:auto_generated"
-Info (12128): Elaborating entity "mux2_1bit" for hierarchy "Datapath:inst|ALU:inst|mux2_1bit:inst9"
-Info (12128): Elaborating entity "FA_32bit" for hierarchy "Datapath:inst|ALU:inst|FA_32bit:inst"
-Info (12128): Elaborating entity "FA_1bit" for hierarchy "Datapath:inst|ALU:inst|FA_32bit:inst|FA_1bit:inst"
-Warning (12125): Using design file fa.bdf, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
-    Info (12023): Found entity 1: FA
-Info (12128): Elaborating entity "FA" for hierarchy "Datapath:inst|ALU:inst|FA_32bit:inst|FA:inst11"
-Info (12128): Elaborating entity "RegFile_32bit" for hierarchy "Datapath:inst|RegFile_32bit:inst4"
-Warning (275011): Block or symbol "Reg_32bit" of instance "inst4" overlaps another block or symbol
-Info (12128): Elaborating entity "mux5to1_32bit" for hierarchy "Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst7"
-Info (12128): Elaborating entity "mux5to1" for hierarchy "Datapath:inst|RegFile_32bit:inst4|mux5to1_32bit:inst7|mux5to1:inst"
-Info (12128): Elaborating entity "Reg_32bit" for hierarchy "Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2"
-Info (12128): Elaborating entity "Reg_8bit" for hierarchy "Datapath:inst|RegFile_32bit:inst4|Reg_32bit:inst2|Reg_8bit:inst"
-Info (12128): Elaborating entity "5to32Decoder" for hierarchy "Datapath:inst|RegFile_32bit:inst4|5to32Decoder:inst"
-Info (12128): Elaborating entity "3to8Decoder" for hierarchy "Datapath:inst|RegFile_32bit:inst4|5to32Decoder:inst|3to8Decoder:inst"
-Info (12128): Elaborating entity "2to4Decoder" for hierarchy "Datapath:inst|RegFile_32bit:inst4|5to32Decoder:inst|2to4Decoder:inst4"
-Info (12128): Elaborating entity "IMEM32bit" for hierarchy "Datapath:inst|IMEM32bit:inst1"
-Warning (10030): Net "rom.data_a" at IMEM32bit.v(6) has no driver or initial value, using a default initial value '0'
-Warning (10030): Net "rom.waddr_a" at IMEM32bit.v(6) has no driver or initial value, using a default initial value '0'
-Warning (10030): Net "rom.we_a" at IMEM32bit.v(6) has no driver or initial value, using a default initial value '0'
-Info (12128): Elaborating entity "4" for hierarchy "Datapath:inst|4:inst8"
-Info (12128): Elaborating entity "DataMem" for hierarchy "Datapath:inst|DataMem:inst2"
-Info (12128): Elaborating entity "MC_32bit" for hierarchy "Datapath:inst|DataMem:inst2|MC_32bit:inst1"
-Info (12128): Elaborating entity "mux2_5bit" for hierarchy "Datapath:inst|mux2_5bit:inst7"
-Info (12128): Elaborating entity "BUSMUX" for hierarchy "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst"
-Info (12130): Elaborated megafunction instantiation "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst"
-Info (12133): Instantiated megafunction "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst" with the following parameter:
-    Info (12134): Parameter "WIDTH" = "5"
-Info (12128): Elaborating entity "lpm_mux" for hierarchy "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst|lpm_mux:$00000"
-Info (12131): Elaborated megafunction instantiation "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst|lpm_mux:$00000", which is child of megafunction instantiation "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst"
-Info (12021): Found 1 design units, including 1 entities, in source file db/mux_pmc.tdf
-    Info (12023): Found entity 1: mux_pmc
-Info (12128): Elaborating entity "mux_pmc" for hierarchy "Datapath:inst|mux2_5bit:inst7|BUSMUX:inst|lpm_mux:$00000|mux_pmc:auto_generated"
-Info (12128): Elaborating entity "SignExtend" for hierarchy "Datapath:inst|SignExtend:inst10"
-Warning (275011): Block or symbol "AND2" of instance "inst6" overlaps another block or symbol
-Info (12128): Elaborating entity "CU" for hierarchy "CU:inst2"
-Warning (19016): Clock multiplexers are found and protected
-    Warning (19017): Found clock multiplexer Datapath:inst|ALU:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[0]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[31]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[30]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[29]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[28]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[27]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[26]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[25]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[24]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[23]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[22]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[21]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[20]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[19]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[18]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[17]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[16]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[15]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[14]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[13]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[12]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[11]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[10]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[9]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[8]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[7]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[6]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[5]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[4]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[3]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[2]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[1]~synth
-    Warning (19017): Found clock multiplexer Datapath:inst|mux2_32bit:inst6|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[0]~synth
-Info (276014): Found 1 instances of uninferred RAM logic
-    Info (276004): RAM logic "Datapath:inst|IMEM32bit:inst1|rom" is uninferred due to inappropriate RAM size
-Critical Warning (127005): Memory depth (8) in the design file differs from memory depth (5) in the Memory Initialization File "C:/HocTap/2025-2026/LLS/PROJECT/LAB6/db/23521501_23520097.ram0_IMEM32bit_e5529b7f.hdl.mif" -- setting initial value for remaining addresses to 0
-Warning (13050): Open-drain buffer(s) that do not directly drive top-level pin(s) are removed
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst12" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[31]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst11" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[30]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst10" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[29]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst9" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[28]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst16" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[27]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst15" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[26]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst14" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[25]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst13" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[24]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst28" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[23]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst27" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[22]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst26" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[21]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst25" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[20]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst32" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[19]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst31" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[18]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst30" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[17]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst29" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[16]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst44" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[15]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst43" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[14]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst42" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[13]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst41" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[12]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst48" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[11]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst47" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[10]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst46" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[9]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst45" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[8]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst60" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[7]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst59" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[6]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst58" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[5]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst57" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[4]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst64" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[3]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst63" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[2]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst62" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[1]" into a wire
-    Warning (13051): Converted the fanout from the open-drain buffer "Datapath:inst|DataMem:inst2|MC_32bit:inst1|inst61" to the node "Datapath:inst|mux2_32bit:inst9|busmux:inst|lpm_mux:$00000|mux_9oc:auto_generated|result_node[0]" into a wire
-Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "In1ALU[31]" is stuck at GND
-    Warning (13410): Pin "In1ALU[30]" is stuck at GND
-    Warning (13410): Pin "In1ALU[29]" is stuck at GND
-    Warning (13410): Pin "In1ALU[28]" is stuck at GND
-    Warning (13410): Pin "In1ALU[27]" is stuck at GND
-    Warning (13410): Pin "In1ALU[26]" is stuck at GND
-    Warning (13410): Pin "In1ALU[25]" is stuck at GND
-    Warning (13410): Pin "In1ALU[24]" is stuck at GND
-    Warning (13410): Pin "In1ALU[23]" is stuck at GND
-    Warning (13410): Pin "In1ALU[22]" is stuck at GND
-    Warning (13410): Pin "In1ALU[21]" is stuck at GND
-    Warning (13410): Pin "In1ALU[20]" is stuck at GND
-    Warning (13410): Pin "In1ALU[19]" is stuck at GND
-    Warning (13410): Pin "In1ALU[18]" is stuck at GND
-    Warning (13410): Pin "In1ALU[17]" is stuck at GND
-    Warning (13410): Pin "In1ALU[16]" is stuck at GND
-    Warning (13410): Pin "In1ALU[15]" is stuck at GND
-    Warning (13410): Pin "In1ALU[14]" is stuck at GND
-    Warning (13410): Pin "In1ALU[13]" is stuck at GND
-    Warning (13410): Pin "In1ALU[12]" is stuck at GND
-    Warning (13410): Pin "In1ALU[11]" is stuck at GND
-    Warning (13410): Pin "In1ALU[10]" is stuck at GND
-    Warning (13410): Pin "In1ALU[9]" is stuck at GND
-    Warning (13410): Pin "In1ALU[8]" is stuck at GND
-    Warning (13410): Pin "In1ALU[7]" is stuck at GND
-    Warning (13410): Pin "In1ALU[6]" is stuck at GND
-    Warning (13410): Pin "In1ALU[5]" is stuck at GND
-    Warning (13410): Pin "In1ALU[4]" is stuck at GND
-    Warning (13410): Pin "In1ALU[3]" is stuck at GND
-    Warning (13410): Pin "In1ALU[2]" is stuck at GND
-    Warning (13410): Pin "In1ALU[1]" is stuck at GND
-    Warning (13410): Pin "In1ALU[0]" is stuck at GND
-    Warning (13410): Pin "opcode[5]" is stuck at GND
-    Warning (13410): Pin "Reg_PC[1]" is stuck at GND
-    Warning (13410): Pin "Reg_PC[0]" is stuck at GND
-    Warning (13410): Pin "SE_result[3]" is stuck at GND
+Info (12021): Found 1 design units, including 1 entities, in source file mux21_4bit.bdf
+    Info (12023): Found entity 1: mux21_4bit
+Info (12021): Found 1 design units, including 1 entities, in source file cmp_1bit.bdf
+    Info (12023): Found entity 1: CMP_1bit
+Info (12021): Found 1 design units, including 1 entities, in source file cmp_5bit.bdf
+    Info (12023): Found entity 1: CMP_5bit
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant0.vhd
+    Info (12022): Found design unit 1: lpm_constant0-SYN
+    Info (12023): Found entity 1: lpm_constant0
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant1.vhd
+    Info (12022): Found design unit 1: lpm_constant1-SYN
+    Info (12023): Found entity 1: lpm_constant1
+Info (12021): Found 1 design units, including 1 entities, in source file alucontrol.bdf
+    Info (12023): Found entity 1: ALUControl
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant2.vhd
+    Info (12022): Found design unit 1: lpm_constant2-SYN
+    Info (12023): Found entity 1: lpm_constant2
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant3.vhd
+    Info (12022): Found design unit 1: lpm_constant3-SYN
+    Info (12023): Found entity 1: lpm_constant3
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant4.vhd
+    Info (12022): Found design unit 1: lpm_constant4-SYN
+    Info (12023): Found entity 1: lpm_constant4
+Info (12021): Found 2 design units, including 1 entities, in source file lpm_constant5.vhd
+    Info (12022): Found design unit 1: lpm_constant5-SYN
+    Info (12023): Found entity 1: lpm_constant5
+Info (12021): Found 1 design units, including 1 entities, in source file control.bdf
+    Info (12023): Found entity 1: Control
+Info (12021): Found 1 design units, including 1 entities, in source file 4_1encoder.bdf
+    Info (12023): Found entity 1: 4_1Encoder
+Info (12021): Found 1 design units, including 1 entities, in source file datamem.v
+    Info (12023): Found entity 1: D_Mem
+Info (12021): Found 1 design units, including 1 entities, in source file sign_extend.bdf
+    Info (12023): Found entity 1: Sign_Extend
+Info (12127): Elaborating entity "Reg_8bit" for the top level hierarchy
+Info (12128): Elaborating entity "mux2_1bit" for hierarchy "mux2_1bit:inst"
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 533 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 2 input pins
-    Info (21059): Implemented 273 output pins
-    Info (21061): Implemented 258 logic cells
-Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 112 warnings
-    Info: Peak virtual memory: 4616 megabytes
-    Info: Processing ended: Tue Dec 16 22:03:55 2025
-    Info: Elapsed time: 00:00:06
-    Info: Total CPU time (on all processors): 00:00:05
+Info (21057): Implemented 27 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 11 input pins
+    Info (21059): Implemented 8 output pins
+    Info (21061): Implemented 8 logic cells
+Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4642 megabytes
+    Info: Processing ended: Tue Dec 23 23:56:09 2025
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:02
 
 

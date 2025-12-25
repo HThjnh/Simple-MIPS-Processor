@@ -20,21 +20,21 @@ applicable agreement for further details.
 */
 (header "symbol" (version "1.2"))
 (symbol
-	(rect 16 16 152 112)
+	(rect 16 16 168 112)
 	(text "mux2_5bit" (rect 5 0 72 15)(font "Arial" (font_size 8)))
 	(text "inst" (rect 8 78 28 92)(font "Arial" ))
 	(port
 		(pt 0 32)
 		(input)
-		(text "I0[4..0]" (rect 0 0 42 15)(font "Arial" (font_size 8)))
-		(text "I0[4..0]" (rect 21 27 63 42)(font "Arial" (font_size 8)))
+		(text "rt[4..0]" (rect 0 0 38 15)(font "Arial" (font_size 8)))
+		(text "rt[4..0]" (rect 21 27 59 42)(font "Arial" (font_size 8)))
 		(line (pt 0 32)(pt 16 32)(line_width 3))
 	)
 	(port
 		(pt 0 48)
 		(input)
-		(text "I1[4..0]" (rect 0 0 42 15)(font "Arial" (font_size 8)))
-		(text "I1[4..0]" (rect 21 43 63 58)(font "Arial" (font_size 8)))
+		(text "rd[4..0]" (rect 0 0 43 15)(font "Arial" (font_size 8)))
+		(text "rd[4..0]" (rect 21 43 64 58)(font "Arial" (font_size 8)))
 		(line (pt 0 48)(pt 16 48)(line_width 3))
 	)
 	(port
@@ -45,13 +45,13 @@ applicable agreement for further details.
 		(line (pt 0 64)(pt 16 64))
 	)
 	(port
-		(pt 136 32)
+		(pt 152 32)
 		(output)
-		(text "Y[4..0]" (rect 0 0 38 15)(font "Arial" (font_size 8)))
-		(text "Y[4..0]" (rect 77 27 115 42)(font "Arial" (font_size 8)))
-		(line (pt 136 32)(pt 120 32)(line_width 3))
+		(text "WD[4..0]" (rect 0 0 54 15)(font "Arial" (font_size 8)))
+		(text "WD[4..0]" (rect 77 27 131 42)(font "Arial" (font_size 8)))
+		(line (pt 152 32)(pt 136 32)(line_width 3))
 	)
 	(drawing
-		(rectangle (rect 16 16 120 80))
+		(rectangle (rect 16 16 136 80))
 	)
 )
